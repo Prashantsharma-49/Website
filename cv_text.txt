@@ -1,0 +1,66 @@
+Prashant Sharma
+Kawasoti-8, Nepal • 079bas029.prashant@pcampus.edu.np • +977-9866140676 • LinkedIn
+Research Interests
+Computational Fluid Dynamics, Fluid Mechanics, Aerodynamics, Propulsion and Machine Learning
+Key Skills
+Software Skills: Ansys, MATLAB & Simulink CATIA, Planemaker, QGroundControl, XFLR5, VS Code
+Programming Skills and Hardware: Python, C, PyTorch, Pixhawk
+Education
+Bachelor′s Degree in Aerospace Engineering, Pulchowk Campus2024 – present
+IOE, Tribhuvan University, Lalitpur, Nepal
+Aggregate: 84.07%
+Work Experiences
+IITK RISE Internship
+Research Intern Dec 2025
+• Conducted CFD simulations to analyze flow behavior and velocity variations for different depths in a parameter
+of an underwater glider (UG).
+• Studied the influence of depth (in a paramater) changes on hydrodynamic performance through simulation
+setup, data extraction, and result analysis.
+Accelerated Komputing
+AI Surrogate InternOct 2025 - Nov 2025
+• Developed and trained a deep learning–based surrogate model using PyTorch to predict airfoil pressure coef-
+ficient (C p) across varying angles of attack (AoA).
+• Processed aerodynamic datasets, performed model training and validation, enabling fast and accurate predic-
+tions while reducing reliance on computationally expensive CFD simulations.
+Academic Projects & Relevant Engagements
+Mentor at Glider Workshop
+SOMES, Pulchowk Campus Jan 2026
+• Mentored participants on drone fundamentals with a focus on aerodynamics, flight performance, and stability
+in UAVs.
+• Guided hands-on learning in drone assembly, testing, and troubleshooting, supporting practical demonstrati-
+ons and project execution.
+Mentor at Autonomous Drone Workshop
+Flying Club, Pulchowk and Department of Mechanical and Aerospace EnginneringJan 2026
+• Guided participants in understanding drone fundamentals, including flight control, sensors, and basic pro-
+gramming for autonomous operation.
+• Provided hands-on support during drone assembly, testing, and troubleshooting while assisting in practical
+demonstrations and project execution.
+Quadcopter Autonomous VTOLJun 2025
+• Designed and developed a vertical take-off and landing (VTOL) UAV with autonomous flight control using
+Pixhawk.
+• Applied principles of aerodynamics, control systems, and embedded systems for UAV design, integration, and
+stable autonomous operation.
+1
+Flying Club, Pulchowk Campus
+Member Feb 2025 - Present
+• Engaged in aeromodelling, simulation, flight demonstrations, and aerodynamics workshops.
+• Participated in knowledge-sharing sessions and technical discussions related to UAV design and flight sys-
+tems.
+Innocraft Feb 2025
+Head of Design Team
+• Contributed to the design and development of various innovative products and engineering solutions as part
+of the design team.
+• Collaborated on concept development, design planning, and prototyping across multidisciplinary projects.
+SEDS, Pulchowk Jun 2023 - Jun 2025
+Event Manager
+• Organized multiple Night Sky Observation and planetarium observation sessions, each attracting 450+ parti-
+cipants on average.
+• Coordinated a CanSat workshop and an AI space art competition with over 100 participants.
+References
+Asst. Prof. Kamal Darlami, Deputy Head of Department, Department of Mechanical and Aerospace Engineering,
+Pulchowk Campus
+Email: darlami.kd@pcampus.edu.np
+Asst. Prof. Biman Rimal, B.E. Project Coordinator, Department of Mechanical and Aerospace Engineering,
+Pulchowk Campus
+Email: biman.rimal@pcampus.edu.np
+2
